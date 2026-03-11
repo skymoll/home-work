@@ -1,0 +1,6 @@
+Напишите программу, которая при запуске выводит ваше имя и фамилию на латинице.
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Artem Lichman");
+    }
+}
